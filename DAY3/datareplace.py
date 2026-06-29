@@ -1,0 +1,6 @@
+password=input("enter password")
+password=password.replace('A','',)
+password=password.replace('a','',)
+password=password.replace('The','',)
+password=password.replace('the','',)
+print(password)
